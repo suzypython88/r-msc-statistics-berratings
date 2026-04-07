@@ -7,6 +7,7 @@ To address the question of whether the building energy rating (BER) database of 
 **Tools:** R, Data Lake
 
 **Repository Contents:**
+- Analysis R Code
 - Thesis Write Up
 - Thesis Results Presentation
 - Example of Building Energy Rating (BER)
